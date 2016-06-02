@@ -3,7 +3,7 @@
 
 ## Overviews of the four projects on which our case studies will be based
 
-### Janelle’s overview of MoEML. 
+### Janelle’s overview of MoEML 
 #### Assets: 
 Gazeteer; mapography of 92 maps of early modern London; Joey produced a finding aid for mortality bills; also edited texts and edition of John Stow’s survey of London marked up to high scholarly standards.
 
