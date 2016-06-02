@@ -43,7 +43,7 @@ Aps allow drilling down.
 The editorial apparatus needs to be revisited, and annotation added. Convert to TEI P5 from P4.
 
 ### Ewa’s overview of The Nxa'amxcín Database and Dictionary
-#### Context
+#### Context:
 Working with the Colville tribes in Washington State. There are 3 major language groups among the Colville tribes, and 23 languages in the Salish family, 7 in the interior. 
 The dictionary answers the fundamental linguistic question: what does the language look like? 
 
