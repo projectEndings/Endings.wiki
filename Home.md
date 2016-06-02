@@ -84,7 +84,7 @@ Browser to controller (fields request) to XQuery. Controller and XQuery inside d
 
 #### AJAX links: “What you think in your doc is not in your doc.” Information in different places; pointers.
 
-### Problems with model:
+### Problems with model
 •	Forgetting to upload to eXist.
 •	Web aps are thus difficult to archive.
 •	Taking a single doc from the collection is tricky – but survival counts on others using our data. If “all the other crap” is necessary then…
