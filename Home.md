@@ -137,7 +137,7 @@ A dynamic search engine is important, but in static build there is no database e
 
 Google and gaming search engines: we need the librarians to explore this question.
 
-##. 4.  Joey on using diagnostics
+## 4.  Joey on using diagnostics
 
 Generated file displays common encoding errors not caught by validation. Validation doesn’t handle linked data.
 
