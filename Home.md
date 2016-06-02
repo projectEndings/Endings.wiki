@@ -1,5 +1,5 @@
 # Project Endings
-Notes from study day, 17 May 2016
+# Notes from study day, 17 May 2016
 
 1.  Overviews of the four projects on which our case studies will be based.
 
