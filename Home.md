@@ -170,7 +170,7 @@ Martin: HCMC could build a diagnostic tool for sites to test their archivability
 
 ## 6.  John on digital archaeology
 
-A fascinating history of hardware and software is available in the slide deck.
+A fascinating history of hardware and software is available in the slide deck. Brief overview of strategies for keeping obsolete formats and old media alive (content acquisition, format migration, emulation)
 
 ## 7.  Lisa
 The Library colleagues can create a prototype for library strategy, guidance for researchers, and requirements for researchers. 
